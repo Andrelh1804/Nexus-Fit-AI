@@ -28,6 +28,10 @@ function RootLayoutNav() {
       <Stack.Screen name="profile" options={{ headerShown: false }} />
       <Stack.Screen name="workout-session" options={{ headerShown: false, gestureEnabled: false }} />
       <Stack.Screen name="ai-coach" options={{ headerShown: false }} />
+      <Stack.Screen name="streaming" options={{ headerShown: false }} />
+      <Stack.Screen name="body-progress" options={{ headerShown: false }} />
+      <Stack.Screen name="health" options={{ headerShown: false }} />
+      <Stack.Screen name="marketplace" options={{ headerShown: false }} />
     </Stack>
   );
 }

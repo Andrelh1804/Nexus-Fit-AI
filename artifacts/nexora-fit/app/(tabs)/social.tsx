@@ -7,6 +7,7 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
+import { router } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { LinearGradient } from "expo-linear-gradient";
 import { Feather } from "@expo/vector-icons";
@@ -51,6 +52,32 @@ export default function SocialScreen() {
         contentContainerStyle={[styles.scroll, { paddingTop: topPad + 16, paddingBottom: bottomPad + 100 }]}
       >
         <Text style={[styles.screenTitle, { color: colors.foreground }]}>Community</Text>
+
+        {/* Quick Access: Streaming & Marketplace */}
+        <View style={styles.quickRow}>
+          <TouchableOpacity
+            onPress={() => { Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light); router.push("/streaming"); }}
+            activeOpacity={0.85}
+            style={{ flex: 1 }}
+          >
+            <LinearGradient colors={["#3B0764", "#7C3AED"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.quickCard}>
+              <Feather name="play-circle" size={22} color="#fff" />
+              <Text style={styles.quickCardTitle}>Live Classes</Text>
+              <Text style={styles.quickCardSub}>2 live now</Text>
+            </LinearGradient>
+          </TouchableOpacity>
+          <TouchableOpacity
+            onPress={() => { Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light); router.push("/marketplace"); }}
+            activeOpacity={0.85}
+            style={{ flex: 1 }}
+          >
+            <LinearGradient colors={["#065F46", "#10B981"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.quickCard}>
+              <Feather name="shopping-bag" size={22} color="#fff" />
+              <Text style={styles.quickCardTitle}>Shop</Text>
+              <Text style={styles.quickCardSub}>Earn XP with orders</Text>
+            </LinearGradient>
+          </TouchableOpacity>
+        </View>
 
         {/* Tab Switcher */}
         <View style={[styles.tabRow, { backgroundColor: colors.card, borderColor: colors.border }]}>
@@ -168,6 +195,10 @@ const styles = StyleSheet.create({
   root: { flex: 1 },
   scroll: { paddingHorizontal: 20, gap: 16 },
   screenTitle: { fontFamily: "Inter_700Bold", fontSize: 26, letterSpacing: -0.5 },
+  quickRow: { flexDirection: "row", gap: 10 },
+  quickCard: { borderRadius: 16, padding: 14, gap: 4 },
+  quickCardTitle: { color: "#fff", fontFamily: "Inter_700Bold", fontSize: 14, marginTop: 4 },
+  quickCardSub: { color: "rgba(255,255,255,0.7)", fontFamily: "Inter_400Regular", fontSize: 11 },
   tabRow: { flexDirection: "row", borderRadius: 14, borderWidth: 1, padding: 4, gap: 4 },
   tabBtn: { flex: 1, borderRadius: 10, paddingVertical: 8, alignItems: "center" },
   tabText: { fontFamily: "Inter_600SemiBold", fontSize: 13 },

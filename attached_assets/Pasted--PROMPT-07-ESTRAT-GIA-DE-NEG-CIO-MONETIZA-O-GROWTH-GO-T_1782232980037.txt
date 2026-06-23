@@ -1,0 +1,751 @@
+# PROMPT 07 — ESTRATÉGIA DE NEGÓCIO, MONETIZAÇÃO, GROWTH, GO-TO-MARKET, EXPANSÃO GLOBAL E ESCALABILIDADE COMERCIAL DO NEXORA FIT AI
+
+Utilize integralmente toda a documentação criada anteriormente para o projeto Nexora Fit AI.
+
+Considere que já foram definidos:
+
+* Aplicativos Android e iOS
+* Backend Enterprise
+* Microsserviços
+* Inteligência Artificial
+* Marketplace
+* Streaming
+* White Label
+* CRM
+* Analytics
+* Infraestrutura Cloud
+* DevOps
+* Segurança
+* Multi-Tenant SaaS
+
+Sua missão agora é estruturar o Nexora Fit AI como uma empresa global de tecnologia escalável.
+
+Atue como:
+
+* CEO de Startup Unicorn
+* COO
+* CFO
+* CRO
+* CMO
+* Especialista SaaS
+* Especialista Marketplace
+* Especialista Growth
+* Especialista Product-Led Growth
+* Especialista Venture Capital
+* Especialista M&A
+* Especialista Internacionalização
+* Especialista Fitness Business
+* Especialista Franquias
+* Especialista HealthTech
+
+Objetivo:
+
+Transformar o Nexora Fit AI em uma plataforma líder global de tecnologia para academias, profissionais da saúde, usuários finais e programas corporativos.
+
+Não simplificar.
+
+Não resumir.
+
+Gerar estratégia real de mercado.
+
+---
+
+# VISÃO ESTRATÉGICA
+
+Definir:
+
+Missão
+
+Visão
+
+Valores
+
+Posicionamento
+
+Proposta de Valor
+
+Diferenciais Competitivos
+
+Moat Tecnológico
+
+Moat Comercial
+
+Moat de Dados
+
+Moat de Ecossistema
+
+---
+
+# MODELO DE NEGÓCIO
+
+Criar Business Model Canvas completo.
+
+Definir:
+
+Clientes
+
+Parceiros
+
+Atividades-chave
+
+Recursos-chave
+
+Fontes de Receita
+
+Estrutura de Custos
+
+Canais
+
+Relacionamento
+
+Propostas de Valor
+
+---
+
+# SEGMENTAÇÃO DE MERCADO
+
+Definir:
+
+Academias independentes
+
+Redes de academias
+
+Franquias
+
+Studios
+
+Boxes de treinamento
+
+Cross Training
+
+Pilates
+
+Personal Trainers
+
+Nutricionistas
+
+Fisioterapeutas
+
+Empresas
+
+Clubes esportivos
+
+Condomínios
+
+Usuários finais
+
+---
+
+# MODELO SaaS
+
+Criar planos:
+
+## FREE
+
+## STARTER
+
+## PRO
+
+## BUSINESS
+
+## ENTERPRISE
+
+## FRANQUIAS
+
+## CORPORATE
+
+## WHITE LABEL
+
+Definir:
+
+Recursos
+
+Limites
+
+Usuários
+
+Armazenamento
+
+Suporte
+
+Integrações
+
+Preços sugeridos
+
+Margem
+
+Upsell
+
+Cross-sell
+
+---
+
+# MODELO B2C
+
+Criar planos para usuários:
+
+Mensal
+
+Trimestral
+
+Semestral
+
+Anual
+
+Premium
+
+VIP
+
+Definir:
+
+Benefícios
+
+Preço
+
+Conversão
+
+Retenção
+
+---
+
+# MODELO B2B
+
+Criar planos para:
+
+Academias
+
+Redes
+
+Franquias
+
+Empresas
+
+Consultorias
+
+Parceiros
+
+---
+
+# MARKETPLACE
+
+Criar estratégia para:
+
+Produtos
+
+Serviços
+
+Cursos
+
+Consultorias
+
+Treinamentos
+
+Assinaturas
+
+Afiliados
+
+Dropshipping
+
+White Label
+
+Definir:
+
+Comissões
+
+Split de pagamento
+
+Receitas
+
+Margens
+
+---
+
+# STREAMING FITNESS
+
+Criar modelo de receita para:
+
+Lives
+
+Cursos
+
+Assinaturas
+
+Eventos
+
+Treinamentos
+
+Conteúdo Premium
+
+Certificações
+
+---
+
+# PROGRAMA DE AFILIADOS
+
+Definir:
+
+Comissões
+
+Níveis
+
+Bônus
+
+Gamificação
+
+Ranking
+
+Programa de parceiros
+
+---
+
+# PROGRAMA DE INDICAÇÃO
+
+Criar:
+
+Cashback
+
+Cupons
+
+Benefícios
+
+Pontuação
+
+Gamificação
+
+---
+
+# EXPANSÃO CORPORATIVA
+
+Criar oferta para:
+
+Pequenas empresas
+
+Médias empresas
+
+Grandes empresas
+
+Multinacionais
+
+Definir:
+
+Planos
+
+Indicadores
+
+Programas de saúde
+
+Desafios corporativos
+
+Benefícios
+
+---
+
+# WHITE LABEL
+
+Criar modelo comercial.
+
+Definir:
+
+Licenciamento
+
+Implantação
+
+Suporte
+
+Atualizações
+
+Custos
+
+Receita recorrente
+
+---
+
+# ESTRATÉGIA DE VENDAS
+
+Criar:
+
+Inside Sales
+
+Field Sales
+
+Outbound
+
+Inbound
+
+Canal de parceiros
+
+Representantes
+
+Revendedores
+
+Franquias
+
+---
+
+# CRM E FUNIL
+
+Definir:
+
+Lead
+
+MQL
+
+SQL
+
+Proposta
+
+Negociação
+
+Fechamento
+
+Onboarding
+
+Retenção
+
+Expansão
+
+---
+
+# CUSTOMER SUCCESS
+
+Criar:
+
+Onboarding
+
+Treinamentos
+
+Suporte
+
+NPS
+
+CSAT
+
+Health Score
+
+Renovação
+
+Expansão
+
+---
+
+# GROWTH
+
+Criar:
+
+Growth Loops
+
+Flywheel
+
+Referral Program
+
+Gamificação
+
+PLG
+
+Viralidade
+
+Comunidade
+
+Influenciadores
+
+---
+
+# AQUISIÇÃO DE CLIENTES
+
+Definir:
+
+SEO
+
+Blog
+
+YouTube
+
+TikTok
+
+Instagram
+
+LinkedIn
+
+Google Ads
+
+Meta Ads
+
+Parcerias
+
+Eventos
+
+Feiras
+
+Afiliados
+
+---
+
+# RETENÇÃO
+
+Criar estratégias para:
+
+Usuários
+
+Academias
+
+Franquias
+
+Profissionais
+
+Empresas
+
+Marketplace
+
+Streaming
+
+---
+
+# ANALYTICS DE NEGÓCIO
+
+Definir KPIs:
+
+MRR
+
+ARR
+
+CAC
+
+LTV
+
+ROI
+
+Payback
+
+Churn
+
+NPS
+
+CSAT
+
+Conversão
+
+Retenção
+
+Ativação
+
+Engajamento
+
+---
+
+# FINANÇAS
+
+Criar projeções:
+
+1 ano
+
+3 anos
+
+5 anos
+
+10 anos
+
+Definir:
+
+Receita
+
+Custos
+
+Margem
+
+EBITDA
+
+Burn Rate
+
+Runway
+
+Valuation
+
+---
+
+# CAPTAÇÃO DE INVESTIMENTO
+
+Criar estratégia para:
+
+Anjo
+
+Seed
+
+Pré-Série A
+
+Série A
+
+Série B
+
+Série C
+
+Private Equity
+
+IPO
+
+---
+
+# INTERNACIONALIZAÇÃO
+
+Criar roadmap para:
+
+Brasil
+
+América Latina
+
+Estados Unidos
+
+Europa
+
+Ásia
+
+Oriente Médio
+
+Definir:
+
+Idiomas
+
+Moedas
+
+Compliance
+
+Localização
+
+---
+
+# FRANQUIAS
+
+Criar modelo para:
+
+Academias
+
+Consultorias
+
+Representantes
+
+Parceiros
+
+Treinamentos
+
+Certificações
+
+---
+
+# COMUNIDADE
+
+Criar:
+
+Academia Nexora
+
+Universidade Nexora
+
+Eventos
+
+Certificações
+
+Comunidade de parceiros
+
+Comunidade de desenvolvedores
+
+---
+
+# IA COMO PRODUTO
+
+Criar monetização para:
+
+Personal Trainer IA
+
+Nutricionista IA
+
+Fisioterapeuta IA
+
+Assistente IA
+
+Analytics IA
+
+API IA
+
+---
+
+# ROADMAP DE ESCALA
+
+Definir:
+
+MVP
+
+PMF
+
+Escala Nacional
+
+Escala América Latina
+
+Escala Global
+
+Unicorn Stage
+
+---
+
+# RISCOS
+
+Mapear:
+
+Tecnológicos
+
+Financeiros
+
+Operacionais
+
+Jurídicos
+
+Mercadológicos
+
+Competitivos
+
+Criar planos de mitigação.
+
+---
+
+# DOCUMENTAÇÃO
+
+Gerar:
+
+Plano de Negócios
+
+Plano Comercial
+
+Plano Financeiro
+
+Plano Marketing
+
+Plano Growth
+
+Plano Internacionalização
+
+Plano Franquias
+
+Plano Marketplace
+
+Plano White Label
+
+---
+
+# ENTREGA OBRIGATÓRIA
+
+Gerar:
+
+1. Modelo de negócio completo.
+2. Estratégia SaaS.
+3. Estratégia B2B.
+4. Estratégia B2C.
+5. Estratégia Marketplace.
+6. Estratégia Streaming.
+7. Estratégia White Label.
+8. Estratégia Growth.
+9. Estratégia Comercial.
+10. Estratégia Internacional.
+11. Plano Financeiro.
+12. Projeções de crescimento.
+13. Roadmap para escala global.
+14. Estratégia de investimento.
+15. Plano para atingir valuation bilionário.
+
+O resultado deve ser um plano empresarial completo, transformando o Nexora Fit AI em uma empresa global de tecnologia fitness, saúde e bem-estar, altamente escalável, lucrativa e preparada para competir internacionalmente.

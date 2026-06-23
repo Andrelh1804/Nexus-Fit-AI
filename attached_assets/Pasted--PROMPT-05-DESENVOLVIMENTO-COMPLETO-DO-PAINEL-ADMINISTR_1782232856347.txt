@@ -1,0 +1,799 @@
+# PROMPT 05 — DESENVOLVIMENTO COMPLETO DO PAINEL ADMINISTRATIVO WEB, PAINEL MASTER SaaS, CRM, BI, ANALYTICS E WHITE LABEL DO NEXORA FIT AI
+
+Utilize integralmente toda a documentação gerada anteriormente para o projeto Nexora Fit AI.
+
+Considere que o backend enterprise, banco de dados, APIs, microsserviços, aplicativos Flutter Android/iOS e arquitetura já foram definidos.
+
+Sua missão agora é projetar e desenvolver todo o ecossistema WEB ADMINISTRATIVO da plataforma.
+
+Atue como:
+
+* CTO Enterprise
+* Arquiteto SaaS
+* Especialista Next.js
+* Especialista React
+* Especialista TypeScript
+* Especialista UX/UI Dashboard
+* Especialista BI
+* Especialista Analytics
+* Especialista CRM
+* Especialista ERP
+* Especialista Financeiro
+* Especialista Growth
+* Especialista White Label
+* Especialista Multiempresa
+* Especialista Multiunidade
+
+O resultado deve ser nível Enterprise, escalável para milhares de academias e milhões de usuários.
+
+---
+
+# OBJETIVO
+
+Criar:
+
+## Portal Administrativo da Academia
+
+## Portal Administrativo da Franquia
+
+## Portal Corporativo
+
+## Painel Master SaaS
+
+## White Label Manager
+
+## CRM Inteligente
+
+## BI Analytics
+
+## Central Financeira
+
+## Marketplace Manager
+
+## Streaming Manager
+
+## Centro de IA
+
+## Central de Configurações
+
+---
+
+# TECNOLOGIAS
+
+Frontend:
+
+* Next.js
+* React
+* TypeScript
+* TailwindCSS
+* ShadCN UI
+
+Visualização:
+
+* ECharts
+* Recharts
+* D3.js
+
+Tempo real:
+
+* WebSockets
+* SSE
+
+Autenticação:
+
+* OAuth2
+* JWT
+* MFA
+
+---
+
+# ESTRUTURA DE PORTAIS
+
+Criar os seguintes ambientes:
+
+### Portal da Academia
+
+### Portal da Franquia
+
+### Portal Corporativo
+
+### Painel SaaS Global
+
+### Painel White Label
+
+### Portal Marketplace
+
+### Portal Streaming
+
+---
+
+# DESIGN SYSTEM WEB
+
+Criar Design System Enterprise.
+
+Definir:
+
+* Grid System
+* Espaçamentos
+* Tipografia
+* Componentes
+* Modais
+* Cards
+* Dashboards
+
+Criar:
+
+* Dark Mode
+* Light Mode
+
+Inspirado em:
+
+* HubSpot
+* Salesforce
+* Notion
+* Stripe Dashboard
+* Google Analytics
+
+---
+
+# DASHBOARD EXECUTIVO
+
+Exibir:
+
+Receita
+
+MRR
+
+ARR
+
+CAC
+
+LTV
+
+ROI
+
+Retenção
+
+Churn
+
+Ticket Médio
+
+Inadimplência
+
+Ocupação
+
+Check-ins
+
+Engajamento
+
+Performance dos alunos
+
+Performance dos profissionais
+
+Utilização dos recursos
+
+---
+
+# CRM INTELIGENTE
+
+Criar:
+
+Pipeline visual
+
+Kanban
+
+Leads
+
+Matrículas
+
+Conversões
+
+Renovações
+
+Cancelamentos
+
+Follow-ups
+
+Histórico
+
+Automações
+
+---
+
+# IA DE RETENÇÃO
+
+Detectar:
+
+Risco de evasão
+
+Baixa frequência
+
+Baixo engajamento
+
+Cancelamento iminente
+
+Inadimplência
+
+Gerar:
+
+Campanhas automáticas
+
+Notificações
+
+Recomendações
+
+Alertas
+
+---
+
+# GESTÃO DE ALUNOS
+
+Permitir:
+
+Cadastro
+
+Planos
+
+Histórico
+
+Frequência
+
+Pagamentos
+
+Documentos
+
+Avaliações
+
+Treinos
+
+Nutrição
+
+Comunicação
+
+---
+
+# GESTÃO DE PROFISSIONAIS
+
+Gerenciar:
+
+Personais
+
+Nutricionistas
+
+Fisioterapeutas
+
+Instrutores
+
+Recepcionistas
+
+Administradores
+
+Permissões
+
+Escalas
+
+Metas
+
+Comissões
+
+---
+
+# GESTÃO DE FUNCIONÁRIOS
+
+Controlar:
+
+Jornada
+
+Escalas
+
+Presença
+
+Produtividade
+
+Avaliações
+
+Treinamentos
+
+---
+
+# GESTÃO FINANCEIRA
+
+Controlar:
+
+Receitas
+
+Despesas
+
+Fluxo de Caixa
+
+Contas a Pagar
+
+Contas a Receber
+
+Comissões
+
+Tributos
+
+Notas Fiscais
+
+---
+
+# COBRANÇAS
+
+Integrar:
+
+Pix
+
+Cartão
+
+Boleto
+
+Recorrência
+
+Gateways:
+
+Asaas
+
+Mercado Pago
+
+Stripe
+
+PagSeguro
+
+Pagar.me
+
+---
+
+# GESTÃO DE PLANOS
+
+Criar:
+
+Planos Mensais
+
+Planos Trimestrais
+
+Planos Semestrais
+
+Planos Anuais
+
+Planos Corporativos
+
+Planos Premium
+
+Planos White Label
+
+---
+
+# CONTROLE DE ACESSO
+
+Gerenciar:
+
+QR Code
+
+NFC
+
+Biometria
+
+Face ID
+
+Reconhecimento Facial
+
+Totens
+
+Catracas
+
+---
+
+# GESTÃO DE EQUIPAMENTOS
+
+Inventário
+
+Manutenção
+
+Vida Útil
+
+Custos
+
+Histórico
+
+Ocupação
+
+Utilização
+
+---
+
+# AVALIAÇÕES FÍSICAS
+
+Registrar:
+
+Peso
+
+Altura
+
+IMC
+
+Circunferências
+
+Bioimpedância
+
+Fotos
+
+Histórico
+
+Comparativos
+
+---
+
+# GESTÃO DE TREINOS
+
+Permitir:
+
+Criação
+
+Edição
+
+Biblioteca
+
+Templates
+
+Periodização
+
+Atribuição em massa
+
+IA de geração automática
+
+---
+
+# GESTÃO NUTRICIONAL
+
+Controlar:
+
+Dietas
+
+Pacientes
+
+Consultas
+
+Evolução
+
+Relatórios
+
+---
+
+# GESTÃO FISIOTERÁPICA
+
+Controlar:
+
+Protocolos
+
+Pacientes
+
+Evolução
+
+Reabilitação
+
+Alta
+
+---
+
+# MARKETPLACE MANAGER
+
+Gerenciar:
+
+Produtos
+
+Categorias
+
+Pedidos
+
+Comissões
+
+Estoque
+
+Fornecedores
+
+Cupons
+
+Cashback
+
+Afiliados
+
+---
+
+# STREAMING MANAGER
+
+Gerenciar:
+
+Vídeos
+
+Lives
+
+Eventos
+
+Cursos
+
+Professores
+
+Categorias
+
+Assinaturas
+
+Estatísticas
+
+---
+
+# ÁREA CORPORATIVA
+
+Gerenciar:
+
+Empresas
+
+Colaboradores
+
+Desafios
+
+Programas de saúde
+
+Indicadores corporativos
+
+Relatórios executivos
+
+---
+
+# ANALYTICS AVANÇADO
+
+Criar dashboards para:
+
+Engajamento
+
+Uso dos aplicativos
+
+Frequência
+
+Treinos
+
+Nutrição
+
+Marketplace
+
+Streaming
+
+Receita
+
+Conversão
+
+Retenção
+
+---
+
+# BUSINESS INTELLIGENCE
+
+Implementar:
+
+Data Warehouse
+
+Data Lake
+
+KPIs
+
+OLAP
+
+Relatórios
+
+Insights automáticos
+
+Previsões
+
+---
+
+# IA EXECUTIVA
+
+Criar:
+
+Assistente Executivo IA
+
+Consultor Financeiro IA
+
+Consultor Comercial IA
+
+Consultor Operacional IA
+
+Consultor Marketing IA
+
+---
+
+# CENTRAL DE MARKETING
+
+Criar:
+
+Campanhas
+
+Segmentação
+
+Push
+
+Email
+
+SMS
+
+WhatsApp
+
+Automação
+
+Funis
+
+Remarketing
+
+---
+
+# WHITE LABEL MANAGER
+
+Permitir:
+
+Criar nova academia
+
+Criar nova franquia
+
+Gerar branding
+
+Gerar domínio
+
+Gerar aplicativo Android
+
+Gerar aplicativo iOS
+
+Gerar portal web
+
+Gerar configurações personalizadas
+
+---
+
+# PAINEL MASTER SaaS
+
+Permitir:
+
+Gerenciar todas as academias
+
+Gerenciar franquias
+
+Gerenciar empresas
+
+Gerenciar assinaturas
+
+Gerenciar faturamento
+
+Gerenciar marketplace
+
+Gerenciar streaming
+
+Gerenciar IA
+
+Gerenciar infraestrutura
+
+---
+
+# SEGURANÇA
+
+Implementar:
+
+RBAC
+
+ABAC
+
+LGPD
+
+Logs
+
+Auditoria
+
+MFA
+
+SSO
+
+Criptografia
+
+Monitoramento
+
+Detecção de fraude
+
+---
+
+# OBSERVABILIDADE
+
+Criar:
+
+Logs
+
+Métricas
+
+Tracing
+
+Alertas
+
+Status de serviços
+
+Mapa da infraestrutura
+
+---
+
+# RELATÓRIOS
+
+Gerar:
+
+PDF
+
+Excel
+
+CSV
+
+Dashboards
+
+Relatórios programados
+
+Envio automático
+
+---
+
+# TESTES
+
+Criar:
+
+Unitários
+
+Integração
+
+E2E
+
+Performance
+
+Carga
+
+Segurança
+
+---
+
+# DOCUMENTAÇÃO
+
+Gerar:
+
+Arquitetura
+
+Fluxos
+
+APIs
+
+Módulos
+
+Banco de Dados
+
+Deploy
+
+Operação
+
+Usuário Final
+
+Administrador
+
+---
+
+# ENTREGA OBRIGATÓRIA
+
+Gerar:
+
+1. Estrutura Next.js completa.
+2. Estrutura dos portais.
+3. Wireframes administrativos.
+4. Fluxos de navegação.
+5. Dashboards.
+6. CRM completo.
+7. Financeiro completo.
+8. Marketplace Manager.
+9. Streaming Manager.
+10. BI completo.
+11. Analytics completo.
+12. White Label completo.
+13. Painel SaaS Master.
+14. Segurança completa.
+15. Documentação técnica.
+
+O resultado deve ser um ecossistema administrativo de padrão Salesforce + HubSpot + Stripe Dashboard + Google Analytics + ERP Fitness Enterprise, totalmente integrado aos aplicativos Android/iOS e ao backend do Nexora Fit AI.

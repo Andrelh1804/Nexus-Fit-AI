@@ -7,6 +7,7 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
+import { router } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { LinearGradient } from "expo-linear-gradient";
 import { Feather } from "@expo/vector-icons";
@@ -54,6 +55,32 @@ export default function ProgressScreen() {
         showsVerticalScrollIndicator={false}
         contentContainerStyle={[styles.scroll, { paddingTop: topPad + 16, paddingBottom: bottomPad + 100 }]}
       >
+        {/* Quick Access: Body Progress & Health */}
+        <View style={styles.quickRow}>
+          <TouchableOpacity
+            onPress={() => { Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light); router.push("/body-progress"); }}
+            activeOpacity={0.85}
+            style={{ flex: 1 }}
+          >
+            <LinearGradient colors={["#3B0764", "#7C3AED"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.quickCard}>
+              <Feather name="trending-down" size={22} color="#fff" />
+              <Text style={styles.quickCardTitle}>Body Progress</Text>
+              <Text style={styles.quickCardSub}>Measurements & photos</Text>
+            </LinearGradient>
+          </TouchableOpacity>
+          <TouchableOpacity
+            onPress={() => { Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light); router.push("/health"); }}
+            activeOpacity={0.85}
+            style={{ flex: 1 }}
+          >
+            <LinearGradient colors={["#064E3B", "#10B981"]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.quickCard}>
+              <Feather name="heart" size={22} color="#fff" />
+              <Text style={styles.quickCardTitle}>Health</Text>
+              <Text style={styles.quickCardSub}>Sleep · HR · Wellness</Text>
+            </LinearGradient>
+          </TouchableOpacity>
+        </View>
+
         {/* Level Card */}
         <LinearGradient
           colors={["#3B0764", "#7C3AED"]}
@@ -198,6 +225,10 @@ export default function ProgressScreen() {
 const styles = StyleSheet.create({
   root: { flex: 1 },
   scroll: { paddingHorizontal: 20, gap: 16 },
+  quickRow: { flexDirection: "row", gap: 10 },
+  quickCard: { borderRadius: 16, padding: 14, gap: 4 },
+  quickCardTitle: { color: "#fff", fontFamily: "Inter_700Bold", fontSize: 14, marginTop: 4 },
+  quickCardSub: { color: "rgba(255,255,255,0.7)", fontFamily: "Inter_400Regular", fontSize: 11 },
   levelCard: { borderRadius: 20, padding: 20, gap: 12 },
   levelTop: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
   levelSmall: { color: "rgba(255,255,255,0.7)", fontFamily: "Inter_400Regular", fontSize: 12 },
