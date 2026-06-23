@@ -28,7 +28,7 @@ const TODAY_WORKOUT: WorkoutPlan = {
   accentColor: "#7C3AED",
 };
 
-const LEVEL_NAMES = ["", "Iron", "Bronze", "Silver", "Gold", "Platinum", "Diamond", "Elite"];
+const LEVEL_NAMES = ["", "Ferro", "Bronze", "Prata", "Ouro", "Platina", "Diamante", "Elite"];
 
 export default function HomeScreen() {
   const colors = useColors();
@@ -72,7 +72,7 @@ export default function HomeScreen() {
   }
 
   const hour = new Date().getHours();
-  const greeting = hour < 12 ? "Good morning" : hour < 17 ? "Good afternoon" : "Good evening";
+  const greeting = hour < 12 ? "Bom dia" : hour < 17 ? "Boa tarde" : "Boa noite";
 
   return (
     <View style={[styles.root, { backgroundColor: colors.background }]}>
@@ -103,10 +103,10 @@ export default function HomeScreen() {
         <View style={[styles.levelCard, { backgroundColor: colors.card, borderColor: colors.border }]}>
           <View style={styles.levelRow}>
             <View>
-              <Text style={[styles.levelLabel, { color: colors.mutedForeground }]}>Level {stats.level} · {levelName}</Text>
+              <Text style={[styles.levelLabel, { color: colors.mutedForeground }]}>Nível {stats.level} · {levelName}</Text>
               <Text style={[styles.levelXP, { color: colors.foreground }]}>{stats.xp} XP</Text>
             </View>
-            <Text style={[styles.xpToNext, { color: colors.mutedForeground }]}>{xpToNextLevel} to next</Text>
+            <Text style={[styles.xpToNext, { color: colors.mutedForeground }]}>{xpToNextLevel} para o próximo</Text>
           </View>
           <View style={[styles.xpTrack, { backgroundColor: colors.border }]}>
             <LinearGradient
@@ -119,25 +119,25 @@ export default function HomeScreen() {
         </View>
 
         {/* Daily Stats */}
-        <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Today</Text>
+        <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Hoje</Text>
         <View style={styles.metricsRow}>
-          <MetricCard icon="flame" value={`${dailyStats.caloriesBurned}`} label="kcal burned" color={colors.orange} />
-          <MetricCard icon="droplet" value={`${dailyStats.water}/${waterGoal}`} label="glasses water" color={colors.blue} />
+          <MetricCard icon="flame" value={`${dailyStats.caloriesBurned}`} label="kcal queimadas" color={colors.orange} />
+          <MetricCard icon="droplet" value={`${dailyStats.water}/${waterGoal}`} label="copos d'água" color={colors.blue} />
           <MetricCard
             icon="check-circle"
-            value={dailyStats.workoutDone ? "Done" : "0/1"}
-            label="workout"
+            value={dailyStats.workoutDone ? "Feito" : "0/1"}
+            label="treino"
             color={dailyStats.workoutDone ? colors.emerald : colors.mutedForeground}
           />
         </View>
 
         {/* Today's Workout */}
         <View style={styles.sectionHeader}>
-          <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Today's Workout</Text>
+          <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Treino de Hoje</Text>
           {dailyStats.workoutDone && (
             <View style={[styles.donePill, { backgroundColor: colors.emerald + "22" }]}>
               <Feather name="check" size={12} color={colors.emerald} />
-              <Text style={[styles.donePillText, { color: colors.emerald }]}>Completed</Text>
+              <Text style={[styles.donePillText, { color: colors.emerald }]}>Concluído</Text>
             </View>
           )}
         </View>
@@ -151,7 +151,7 @@ export default function HomeScreen() {
               style={styles.startBtnInner}
             >
               <Feather name="play" size={18} color="#fff" />
-              <Text style={styles.startBtnText}>Start Workout</Text>
+              <Text style={styles.startBtnText}>Iniciar Treino</Text>
             </LinearGradient>
           </TouchableOpacity>
         )}
@@ -168,9 +168,9 @@ export default function HomeScreen() {
               <Feather name="cpu" size={22} color={colors.violetLight} />
             </View>
             <View style={{ flex: 1, gap: 2 }}>
-              <Text style={[styles.aiTitle, { color: colors.foreground }]}>Talk to your AI Coach</Text>
+              <Text style={[styles.aiTitle, { color: colors.foreground }]}>Fale com seu Coach IA</Text>
               <Text style={[styles.aiSubtitle, { color: colors.mutedForeground }]}>
-                Personalized advice based on your goals
+                Conselhos personalizados para seus objetivos
               </Text>
             </View>
             <Feather name="chevron-right" size={18} color={colors.primary} />
@@ -178,7 +178,7 @@ export default function HomeScreen() {
         </TouchableOpacity>
 
         {/* Quick Actions */}
-        <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Quick Actions</Text>
+        <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Ações Rápidas</Text>
         <View style={styles.quickActions}>
           <TouchableOpacity
             onPress={handleWater}
@@ -186,14 +186,14 @@ export default function HomeScreen() {
             style={[styles.quickAction, { backgroundColor: colors.blue + "18", borderColor: colors.blue + "33" }]}
           >
             <Feather name="droplet" size={20} color={colors.blue} />
-            <Text style={[styles.quickActionText, { color: colors.foreground }]}>Log Water</Text>
+            <Text style={[styles.quickActionText, { color: colors.foreground }]}>Registrar Água</Text>
           </TouchableOpacity>
           <TouchableOpacity
             activeOpacity={0.8}
             style={[styles.quickAction, { backgroundColor: colors.emerald + "18", borderColor: colors.emerald + "33" }]}
           >
             <Feather name="camera" size={20} color={colors.emerald} />
-            <Text style={[styles.quickActionText, { color: colors.foreground }]}>Log Meal</Text>
+            <Text style={[styles.quickActionText, { color: colors.foreground }]}>Registrar Refeição</Text>
           </TouchableOpacity>
           <TouchableOpacity
             onPress={handleProfile}
@@ -201,7 +201,7 @@ export default function HomeScreen() {
             style={[styles.quickAction, { backgroundColor: colors.orange + "18", borderColor: colors.orange + "33" }]}
           >
             <Feather name="bar-chart-2" size={20} color={colors.orange} />
-            <Text style={[styles.quickActionText, { color: colors.foreground }]}>Body Stats</Text>
+            <Text style={[styles.quickActionText, { color: colors.foreground }]}>Medidas Corporais</Text>
           </TouchableOpacity>
           <TouchableOpacity
             onPress={handleAICoach}
@@ -209,27 +209,27 @@ export default function HomeScreen() {
             style={[styles.quickAction, { backgroundColor: colors.primary + "18", borderColor: colors.primary + "33" }]}
           >
             <Feather name="cpu" size={20} color={colors.primary} />
-            <Text style={[styles.quickActionText, { color: colors.foreground }]}>AI Coach</Text>
+            <Text style={[styles.quickActionText, { color: colors.foreground }]}>Coach IA</Text>
           </TouchableOpacity>
         </View>
 
         {/* Weekly Summary */}
         <View style={[styles.summaryCard, { backgroundColor: colors.card, borderColor: colors.border }]}>
-          <Text style={[styles.summaryTitle, { color: colors.foreground }]}>This Week</Text>
+          <Text style={[styles.summaryTitle, { color: colors.foreground }]}>Esta Semana</Text>
           <View style={styles.summaryStats}>
             <View style={styles.summaryStat}>
               <Text style={[styles.summaryStatVal, { color: colors.foreground }]}>{stats.totalWorkouts}</Text>
-              <Text style={[styles.summaryStatLabel, { color: colors.mutedForeground }]}>Workouts</Text>
+              <Text style={[styles.summaryStatLabel, { color: colors.mutedForeground }]}>Treinos</Text>
             </View>
             <View style={[styles.summaryDivider, { backgroundColor: colors.border }]} />
             <View style={styles.summaryStat}>
               <Text style={[styles.summaryStatVal, { color: colors.foreground }]}>{stats.streak}</Text>
-              <Text style={[styles.summaryStatLabel, { color: colors.mutedForeground }]}>Day Streak</Text>
+              <Text style={[styles.summaryStatLabel, { color: colors.mutedForeground }]}>Sequência</Text>
             </View>
             <View style={[styles.summaryDivider, { backgroundColor: colors.border }]} />
             <View style={styles.summaryStat}>
               <Text style={[styles.summaryStatVal, { color: colors.foreground }]}>{stats.xp}</Text>
-              <Text style={[styles.summaryStatLabel, { color: colors.mutedForeground }]}>Total XP</Text>
+              <Text style={[styles.summaryStatLabel, { color: colors.mutedForeground }]}>XP Total</Text>
             </View>
           </View>
         </View>

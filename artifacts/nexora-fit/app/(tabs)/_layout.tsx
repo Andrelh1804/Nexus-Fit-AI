@@ -13,23 +13,23 @@ function NativeTabLayout() {
     <NativeTabs>
       <NativeTabs.Trigger name="index">
         <Icon sf={{ default: "house", selected: "house.fill" }} />
-        <Label>Home</Label>
+        <Label>Início</Label>
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="train">
         <Icon sf={{ default: "bolt", selected: "bolt.fill" }} />
-        <Label>Train</Label>
+        <Label>Treinos</Label>
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="nutrition">
         <Icon sf={{ default: "leaf", selected: "leaf.fill" }} />
-        <Label>Nutrition</Label>
+        <Label>Nutrição</Label>
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="progress">
         <Icon sf={{ default: "chart.bar", selected: "chart.bar.fill" }} />
-        <Label>Progress</Label>
+        <Label>Progresso</Label>
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="social">
         <Icon sf={{ default: "person.2", selected: "person.2.fill" }} />
-        <Label>Community</Label>
+        <Label>Comunidade</Label>
       </NativeTabs.Trigger>
     </NativeTabs>
   );
@@ -76,7 +76,7 @@ function ClassicTabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: "Home",
+          title: "Início",
           tabBarIcon: ({ color }) =>
             isIOS ? (
               <SymbolView name="house" tintColor={color} size={22} />
@@ -88,7 +88,7 @@ function ClassicTabLayout() {
       <Tabs.Screen
         name="train"
         options={{
-          title: "Train",
+          title: "Treinos",
           tabBarIcon: ({ color }) =>
             isIOS ? (
               <SymbolView name="bolt.fill" tintColor={color} size={22} />
@@ -100,7 +100,7 @@ function ClassicTabLayout() {
       <Tabs.Screen
         name="nutrition"
         options={{
-          title: "Nutrition",
+          title: "Nutrição",
           tabBarIcon: ({ color }) =>
             isIOS ? (
               <SymbolView name="leaf.fill" tintColor={color} size={22} />
@@ -112,7 +112,7 @@ function ClassicTabLayout() {
       <Tabs.Screen
         name="progress"
         options={{
-          title: "Progress",
+          title: "Progresso",
           tabBarIcon: ({ color }) =>
             isIOS ? (
               <SymbolView name="chart.bar.fill" tintColor={color} size={22} />
@@ -124,7 +124,7 @@ function ClassicTabLayout() {
       <Tabs.Screen
         name="social"
         options={{
-          title: "Community",
+          title: "Comunidade",
           tabBarIcon: ({ color }) =>
             isIOS ? (
               <SymbolView name="person.2.fill" tintColor={color} size={22} />

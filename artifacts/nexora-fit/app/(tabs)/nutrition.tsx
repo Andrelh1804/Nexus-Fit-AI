@@ -27,10 +27,10 @@ interface Meal {
 }
 
 const INITIAL_MEALS: Meal[] = [
-  { id: "1", name: "Greek Yogurt & Berries", calories: 280, protein: 22, carbs: 30, fat: 5, time: "08:15" },
-  { id: "2", name: "Chicken Rice Bowl", calories: 520, protein: 42, carbs: 58, fat: 10, time: "12:30" },
-  { id: "3", name: "Protein Shake", calories: 200, protein: 28, carbs: 15, fat: 3, time: "15:00" },
-  { id: "4", name: "Salmon & Veggies", calories: 450, protein: 38, carbs: 25, fat: 18, time: "19:00" },
+  { id: "1", name: "Iogurte Grego com Frutas", calories: 280, protein: 22, carbs: 30, fat: 5, time: "08:15" },
+  { id: "2", name: "Arroz com Frango", calories: 520, protein: 42, carbs: 58, fat: 10, time: "12:30" },
+  { id: "3", name: "Shake de Proteína", calories: 200, protein: 28, carbs: 15, fat: 3, time: "15:00" },
+  { id: "4", name: "Salmão com Legumes", calories: 450, protein: 38, carbs: 25, fat: 18, time: "19:00" },
 ];
 
 const CALORIE_GOAL = 2200;
@@ -99,17 +99,17 @@ export default function NutritionScreen() {
             <View style={styles.overviewStats}>
               <View style={styles.overviewStat}>
                 <Text style={[styles.overviewVal, { color: colors.foreground }]}>{totalCalories}</Text>
-                <Text style={[styles.overviewLabel, { color: colors.mutedForeground }]}>consumed</Text>
+                <Text style={[styles.overviewLabel, { color: colors.mutedForeground }]}>consumidas</Text>
               </View>
               <View style={[styles.overviewDivider, { backgroundColor: colors.border }]} />
               <View style={styles.overviewStat}>
                 <Text style={[styles.overviewVal, { color: colors.emerald }]}>{CALORIE_GOAL - totalCalories}</Text>
-                <Text style={[styles.overviewLabel, { color: colors.mutedForeground }]}>remaining</Text>
+                <Text style={[styles.overviewLabel, { color: colors.mutedForeground }]}>restantes</Text>
               </View>
               <View style={[styles.overviewDivider, { backgroundColor: colors.border }]} />
               <View style={styles.overviewStat}>
                 <Text style={[styles.overviewVal, { color: colors.orange }]}>{dailyStats.caloriesBurned}</Text>
-                <Text style={[styles.overviewLabel, { color: colors.mutedForeground }]}>burned</Text>
+                <Text style={[styles.overviewLabel, { color: colors.mutedForeground }]}>queimadas</Text>
               </View>
             </View>
           </View>

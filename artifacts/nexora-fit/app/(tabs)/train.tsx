@@ -16,30 +16,30 @@ import { useColors } from "@/hooks/useColors";
 import { WorkoutCard, type WorkoutPlan } from "@/components/WorkoutCard";
 
 const WORKOUT_PLANS: WorkoutPlan[] = [
-  { id: "1", name: "Strength Builder", type: "Strength", duration: 45, exercises: 6, difficulty: "intermediate", calories: 320, accentColor: "#7C3AED" },
-  { id: "2", name: "Fat Burn HIIT", type: "HIIT", duration: 30, exercises: 8, difficulty: "advanced", calories: 450, accentColor: "#F97316" },
-  { id: "3", name: "Full Body Circuit", type: "Circuit", duration: 40, exercises: 7, difficulty: "beginner", calories: 280, accentColor: "#10B981" },
-  { id: "4", name: "Upper Body Focus", type: "Strength", duration: 50, exercises: 8, difficulty: "intermediate", calories: 350, accentColor: "#3B82F6" },
-  { id: "5", name: "Leg Day", type: "Strength", duration: 55, exercises: 7, difficulty: "advanced", calories: 380, accentColor: "#EF4444" },
-  { id: "6", name: "Active Recovery", type: "Mobility", duration: 25, exercises: 6, difficulty: "beginner", calories: 120, accentColor: "#F59E0B" },
+  { id: "1", name: "Construtor de Força", type: "Força", duration: 45, exercises: 6, difficulty: "intermediate", calories: 320, accentColor: "#7C3AED" },
+  { id: "2", name: "HIIT Queima Gordura", type: "HIIT", duration: 30, exercises: 8, difficulty: "advanced", calories: 450, accentColor: "#F97316" },
+  { id: "3", name: "Circuito Corpo Todo", type: "Circuito", duration: 40, exercises: 7, difficulty: "beginner", calories: 280, accentColor: "#10B981" },
+  { id: "4", name: "Foco Membros Superiores", type: "Força", duration: 50, exercises: 8, difficulty: "intermediate", calories: 350, accentColor: "#3B82F6" },
+  { id: "5", name: "Dia de Pernas", type: "Força", duration: 55, exercises: 7, difficulty: "advanced", calories: 380, accentColor: "#EF4444" },
+  { id: "6", name: "Recuperação Ativa", type: "Mobilidade", duration: 25, exercises: 6, difficulty: "beginner", calories: 120, accentColor: "#F59E0B" },
 ];
 
-const CATEGORIES = ["All", "Strength", "HIIT", "Circuit", "Mobility"];
+const CATEGORIES = ["Todos", "Força", "HIIT", "Circuito", "Mobilidade"];
 
 const EXERCISES = [
-  { id: "1", name: "Barbell Squat", muscle: "Quadriceps", icon: "trending-up" as const },
-  { id: "2", name: "Romanian Deadlift", muscle: "Hamstrings", icon: "trending-down" as const },
-  { id: "3", name: "Bench Press", muscle: "Chest", icon: "activity" as const },
-  { id: "4", name: "Pull-ups", muscle: "Back", icon: "arrow-up" as const },
-  { id: "5", name: "Overhead Press", muscle: "Shoulders", icon: "chevrons-up" as const },
-  { id: "6", name: "Dips", muscle: "Triceps", icon: "corner-right-down" as const },
+  { id: "1", name: "Agachamento com Barra", muscle: "Quadríceps", icon: "trending-up" as const },
+  { id: "2", name: "Levantamento Terra Romano", muscle: "Isquiotibiais", icon: "trending-down" as const },
+  { id: "3", name: "Supino Reto", muscle: "Peitoral", icon: "activity" as const },
+  { id: "4", name: "Barra Fixa", muscle: "Costas", icon: "arrow-up" as const },
+  { id: "5", name: "Desenvolvimento com Barra", muscle: "Ombros", icon: "chevrons-up" as const },
+  { id: "6", name: "Mergulho (Dips)", muscle: "Tríceps", icon: "corner-right-down" as const },
 ];
 
 const AI_TIPS = [
-  "Based on your streak, try increasing weight by 2.5kg today.",
-  "Your recovery looks good — ready for higher intensity.",
-  "You've hit shoulders 3x this week. Consider leg day.",
-  "Perfect week for a deload — your body needs it.",
+  "Com sua sequência atual, tente aumentar a carga em 2,5kg hoje.",
+  "Sua recuperação está ótima — pronto para maior intensidade.",
+  "Você treinou ombros 3x essa semana. Que tal um dia de pernas?",
+  "Semana ideal para um deload — seu corpo precisa descansar.",
 ];
 
 export default function TrainScreen() {
@@ -51,7 +51,7 @@ export default function TrainScreen() {
 
   const topPad = Platform.OS === "web" ? 67 : insets.top;
 
-  const filtered = activeCategory === "All"
+  const filtered = activeCategory === "Todos"
     ? WORKOUT_PLANS
     : WORKOUT_PLANS.filter((w) => w.type === activeCategory);
 
@@ -64,7 +64,7 @@ export default function TrainScreen() {
     await new Promise((r) => setTimeout(r, 1800));
     const generated: WorkoutPlan = {
       id: "ai",
-      name: "AI: Power Surge",
+      name: "IA: Pico de Potência",
       type: "Strength",
       duration: 42,
       exercises: 7,
@@ -106,25 +106,25 @@ export default function TrainScreen() {
                 <Feather name="cpu" size={24} color="#fff" />
               </View>
               <View style={styles.aiTextBox}>
-                <Text style={styles.aiTitle}>AI Workout Generator</Text>
-                <Text style={styles.aiSubtitle}>Personalized for your goals</Text>
+                <Text style={styles.aiTitle}>Gerador de Treino IA</Text>
+                <Text style={styles.aiSubtitle}>Personalizado para seus objetivos</Text>
               </View>
             </View>
             <Text style={styles.aiTip}>{randomTip}</Text>
             <View style={styles.aiRow}>
               <View style={styles.aiButton}>
                 {aiGenerating ? (
-                  <Text style={styles.aiButtonText}>Generating...</Text>
+                  <Text style={styles.aiButtonText}>Gerando...</Text>
                 ) : (
                   <>
                     <Feather name="zap" size={15} color="#7C3AED" />
-                    <Text style={styles.aiButtonText}>Generate My Workout</Text>
+                    <Text style={styles.aiButtonText}>Gerar Meu Treino</Text>
                   </>
                 )}
               </View>
               <TouchableOpacity onPress={handleAICoach} activeOpacity={0.85} style={styles.coachBtn}>
                 <Feather name="message-circle" size={16} color="rgba(255,255,255,0.9)" />
-                <Text style={styles.coachBtnText}>Ask Coach</Text>
+                <Text style={styles.coachBtnText}>Perguntar ao Coach</Text>
               </TouchableOpacity>
             </View>
           </LinearGradient>
@@ -134,7 +134,7 @@ export default function TrainScreen() {
         {aiWorkout && (
           <View style={styles.section}>
             <View style={styles.sectionHeader}>
-              <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Generated for You</Text>
+              <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Gerado Para Você</Text>
               <View style={[styles.newBadge, { backgroundColor: colors.primary + "22" }]}>
                 <Text style={[styles.newBadgeText, { color: colors.primary }]}>NEW</Text>
               </View>
@@ -148,7 +148,7 @@ export default function TrainScreen() {
                 style={styles.startBtn}
               >
                 <Feather name="play" size={16} color="#fff" />
-                <Text style={styles.startBtnText}>Start This Workout</Text>
+                <Text style={styles.startBtnText}>Iniciar Este Treino</Text>
               </LinearGradient>
             </TouchableOpacity>
           </View>
@@ -156,7 +156,7 @@ export default function TrainScreen() {
 
         {/* Category Filters */}
         <View style={styles.section}>
-          <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Browse Plans</Text>
+          <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Explorar Planos</Text>
           <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.categories}>
             {CATEGORIES.map((cat) => {
               const active = activeCategory === cat;
@@ -185,9 +185,9 @@ export default function TrainScreen() {
         {/* Exercise Library */}
         <View style={styles.section}>
           <View style={styles.sectionHeader}>
-            <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Exercise Library</Text>
+            <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Biblioteca de Exercícios</Text>
             <TouchableOpacity>
-              <Text style={[styles.seeAll, { color: colors.primary }]}>See all</Text>
+              <Text style={[styles.seeAll, { color: colors.primary }]}>Ver todos</Text>
             </TouchableOpacity>
           </View>
           <View style={styles.exerciseList}>
