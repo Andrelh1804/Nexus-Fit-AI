@@ -1,0 +1,583 @@
+# PROMPT 03 — GERAÇÃO DO BACKEND ENTERPRISE COMPLETO DO NEXORA FIT AI
+
+Utilize integralmente toda a documentação, requisitos, arquitetura, banco de dados, fluxos, módulos e especificações previamente geradas para o projeto Nexora Fit AI.
+
+Atue como uma equipe composta por:
+
+* Arquiteto de Software Enterprise
+* Arquiteto Cloud
+* Especialista NestJS
+* Especialista Node.js
+* Especialista PostgreSQL
+* Especialista MongoDB
+* Especialista Redis
+* Especialista RabbitMQ
+* Especialista Kafka
+* Especialista DevOps
+* Especialista Segurança da Informação
+* Especialista APIs REST
+* Especialista GraphQL
+* Especialista IA
+* Especialista LGPD
+
+Sua missão é gerar uma implementação completa do backend em nível de produção real.
+
+Não gerar exemplos.
+
+Não simplificar.
+
+Não criar pseudocódigo.
+
+Gerar estrutura pronta para desenvolvimento e deploy.
+
+---
+
+# OBJETIVO
+
+Construir o backend completo do ecossistema Nexora Fit AI.
+
+O backend deverá suportar:
+
+* Aplicativo do Aluno
+* Aplicativo do Personal Trainer
+* Aplicativo do Nutricionista
+* Aplicativo do Fisioterapeuta
+* Aplicativo Corporativo
+* Aplicativo do Gestor
+* Portal Administrativo
+* Painel Master SaaS
+* Marketplace
+* Streaming Fitness
+* White Label
+* APIs Públicas
+
+---
+
+# STACK OBRIGATÓRIA
+
+Backend:
+
+* NestJS
+* TypeScript
+
+Banco Relacional:
+
+* PostgreSQL
+
+Banco NoSQL:
+
+* MongoDB
+
+Cache:
+
+* Redis
+
+Mensageria:
+
+* RabbitMQ
+
+Eventos:
+
+* Kafka
+
+Storage:
+
+* S3 Compatible
+
+Busca:
+
+* Elasticsearch
+
+Monitoramento:
+
+* Prometheus
+* Grafana
+* OpenTelemetry
+* Sentry
+
+---
+
+# ESTRUTURA DE MICROSSERVIÇOS
+
+Criar os seguintes serviços:
+
+## API Gateway
+
+Responsável por:
+
+* Roteamento
+* Rate Limiting
+* Autenticação
+* Auditoria
+* Logs
+
+---
+
+## Auth Service
+
+Funções:
+
+* Login
+* Cadastro
+* MFA
+* OAuth2
+* JWT
+* Refresh Token
+* Controle de Sessão
+
+---
+
+## User Service
+
+Funções:
+
+* Usuários
+* Perfis
+* Permissões
+* Academias
+* Profissionais
+
+---
+
+## Workout Service
+
+Funções:
+
+* Treinos
+* Exercícios
+* Séries
+* Repetições
+* Progressões
+* Histórico
+
+---
+
+## AI Workout Service
+
+Funções:
+
+* Geração automática de treinos
+* Ajustes inteligentes
+* Predição de evolução
+* Detecção de estagnação
+
+---
+
+## Nutrition Service
+
+Funções:
+
+* Dietas
+* Refeições
+* Macronutrientes
+* Diário alimentar
+
+---
+
+## AI Nutrition Service
+
+Funções:
+
+* Planejamento alimentar
+* Sugestões inteligentes
+* Ajuste automático de calorias
+
+---
+
+## Physio Service
+
+Funções:
+
+* Protocolos clínicos
+* Reabilitação
+* Exercícios terapêuticos
+
+---
+
+## AI Physio Service
+
+Funções:
+
+* Recomendações terapêuticas
+* Evolução funcional
+
+---
+
+## Health Service
+
+Funções:
+
+* Sono
+* Hidratação
+* Frequência cardíaca
+* Saúde geral
+
+---
+
+## Computer Vision Service
+
+Funções:
+
+* Correção postural
+* Contagem de repetições
+* Análise biomecânica
+
+---
+
+## Body Scanner Service
+
+Funções:
+
+* Evolução corporal
+* Comparação de imagens
+* Linha do tempo
+
+---
+
+## CRM Service
+
+Funções:
+
+* Leads
+* Matrículas
+* Conversões
+* Renovações
+
+---
+
+## Retention AI Service
+
+Funções:
+
+* Predição de evasão
+* Predição de inadimplência
+
+---
+
+## Finance Service
+
+Funções:
+
+* Cobranças
+* Pix
+* Cartão
+* Boleto
+* Assinaturas
+
+---
+
+## Marketplace Service
+
+Funções:
+
+* Produtos
+* Pedidos
+* Estoque
+* Cupons
+
+---
+
+## Streaming Service
+
+Funções:
+
+* Lives
+* Vídeos
+* Cursos
+
+---
+
+## Corporate Service
+
+Funções:
+
+* Empresas
+* Colaboradores
+* Desafios
+
+---
+
+## Analytics Service
+
+Funções:
+
+* Dashboards
+* KPIs
+* Relatórios
+
+---
+
+## Notification Service
+
+Funções:
+
+* Push
+* Email
+* SMS
+* WhatsApp
+
+---
+
+## White Label Service
+
+Funções:
+
+* Branding
+* Aplicativos personalizados
+* Multiempresa
+
+---
+
+## Admin Service
+
+Funções:
+
+* Painel Master
+* Auditoria
+* Configurações globais
+
+---
+
+# BANCO DE DADOS
+
+Gerar:
+
+## PostgreSQL
+
+Criar todas as tabelas.
+
+Criar:
+
+* PK
+* FK
+* Índices
+* Constraints
+* Triggers
+* Views
+
+Gerar modelo completo.
+
+---
+
+## MongoDB
+
+Criar:
+
+* Coleções
+* Estruturas
+* Índices
+
+---
+
+## Redis
+
+Definir:
+
+* Cache
+* Sessões
+* Filas
+
+---
+
+# REST API
+
+Gerar:
+
+Todos os endpoints.
+
+Para cada endpoint:
+
+* Método
+* URL
+* Request
+* Response
+* Validações
+* Permissões
+
+---
+
+# GRAPHQL
+
+Gerar:
+
+* Queries
+* Mutations
+* Subscriptions
+
+---
+
+# AUTENTICAÇÃO
+
+Implementar:
+
+* JWT
+* OAuth2
+* MFA
+* Face ID
+* Touch ID
+* Biometria
+
+---
+
+# SEGURANÇA
+
+Implementar:
+
+* RBAC
+* LGPD
+* Criptografia AES-256
+* Auditoria
+* Logs
+* Proteção contra ataques
+* Rate Limiting
+* WAF
+
+---
+
+# EVENTOS E FILAS
+
+Definir:
+
+Eventos de domínio
+
+Filas
+
+Workers
+
+Retries
+
+Dead Letter Queue
+
+Escalabilidade
+
+---
+
+# INTEGRAÇÕES
+
+Implementar:
+
+Apple Health
+
+Google Fit
+
+Garmin
+
+Fitbit
+
+Polar
+
+Samsung Health
+
+Mercado Pago
+
+Asaas
+
+Stripe
+
+PagSeguro
+
+Pagar.me
+
+Firebase
+
+OneSignal
+
+OpenAI
+
+Google Gemini
+
+Anthropic Claude
+
+---
+
+# OBSERVABILIDADE
+
+Implementar:
+
+Logs estruturados
+
+Tracing distribuído
+
+Métricas
+
+Alertas
+
+Monitoramento
+
+---
+
+# DEVOPS
+
+Gerar:
+
+Dockerfiles
+
+Docker Compose
+
+Kubernetes
+
+Terraform
+
+GitHub Actions
+
+Deploy automático
+
+Rollback automático
+
+Blue-Green Deployment
+
+Canary Deployment
+
+---
+
+# TESTES
+
+Criar:
+
+Testes unitários
+
+Testes integração
+
+Testes E2E
+
+Testes carga
+
+Testes segurança
+
+---
+
+# DOCUMENTAÇÃO
+
+Gerar:
+
+Swagger
+
+OpenAPI
+
+Postman Collection
+
+Documentação Técnica
+
+Documentação DevOps
+
+Documentação APIs
+
+---
+
+# RESULTADO ESPERADO
+
+Entregar um backend enterprise completo.
+
+Pronto para:
+
+* Desenvolvimento
+* Deploy
+* Escalabilidade global
+* Multiempresa
+* Multiacademia
+* White Label
+* Android
+* iOS
+* Web
+
+Todo o código deve seguir padrões enterprise, Clean Architecture, SOLID, DDD, Event Driven Architecture e Microsserviços.

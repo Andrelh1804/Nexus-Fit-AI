@@ -1,0 +1,509 @@
+# PROMPT 02 — ARQUITETURA COMPLETA E EXECUÇÃO DO NEXORA FIT AI
+
+Utilize o documento de requisitos previamente criado para o projeto Nexora Fit AI.
+
+Não resuma.
+
+Não simplifique.
+
+Não gere exemplos genéricos.
+
+Atue como Arquiteto de Software Enterprise, CTO, Tech Lead Mobile, Especialista DevOps e Product Owner.
+
+Sua missão é converter todo o escopo funcional em uma arquitetura real pronta para desenvolvimento.
+
+---
+
+# FASE 1 — MAPEAMENTO COMPLETO DOS MÓDULOS
+
+Liste detalhadamente todos os módulos existentes.
+
+Separar por:
+
+## Aplicativo do Aluno
+
+Descrever:
+
+* Objetivo
+* Funcionalidades
+* Fluxos
+* Dependências
+* Permissões
+
+---
+
+## Aplicativo do Personal Trainer
+
+Descrever:
+
+* Objetivo
+* Funcionalidades
+* Fluxos
+* Dependências
+
+---
+
+## Aplicativo do Nutricionista
+
+Descrever:
+
+* Objetivo
+* Funcionalidades
+* Fluxos
+* Dependências
+
+---
+
+## Aplicativo do Fisioterapeuta
+
+Descrever:
+
+* Objetivo
+* Funcionalidades
+* Fluxos
+* Dependências
+
+---
+
+## Aplicativo do Gestor
+
+Descrever:
+
+* Objetivo
+* Funcionalidades
+* Fluxos
+* Dependências
+
+---
+
+## Marketplace
+
+Descrever:
+
+* Estrutura
+* Fluxos
+* Integrações
+
+---
+
+## Streaming
+
+Descrever:
+
+* Estrutura
+* Fluxos
+* Integrações
+
+---
+
+# FASE 2 — MAPA COMPLETO DE TELAS
+
+Criar todas as telas do sistema.
+
+Para cada tela gerar:
+
+Nome da Tela
+
+Objetivo
+
+Campos
+
+Botões
+
+Ações
+
+Permissões
+
+Integrações
+
+Regras de Negócio
+
+Estados da Interface
+
+Validações
+
+Erros
+
+Layout Mobile
+
+Layout Tablet
+
+Layout Desktop
+
+---
+
+# FASE 3 — UX/UI
+
+Criar Design System completo.
+
+Definir:
+
+* Tipografia
+* Paleta de cores
+* Espaçamentos
+* Componentes
+* Cards
+* Botões
+* Inputs
+* Navegação
+
+Criar:
+
+* Dark Mode
+* Light Mode
+
+Inspirar-se em:
+
+* Strava
+* Nike Training Club
+* Garmin Connect
+* MyFitnessPal
+* Technogym
+
+---
+
+# FASE 4 — BANCO DE DADOS
+
+Criar modelo completo.
+
+Gerar:
+
+## PostgreSQL
+
+Tabelas
+
+Campos
+
+Relacionamentos
+
+Índices
+
+Constraints
+
+Triggers
+
+Views
+
+Stored Procedures
+
+---
+
+## MongoDB
+
+Coleções
+
+Documentos
+
+Estrutura
+
+Índices
+
+---
+
+## Redis
+
+Cache
+
+Sessões
+
+Filas
+
+---
+
+# FASE 5 — MICROSSERVIÇOS
+
+Criar arquitetura completa.
+
+Separar em:
+
+Auth Service
+
+User Service
+
+Workout Service
+
+Nutrition Service
+
+Physio Service
+
+AI Service
+
+Media Service
+
+Marketplace Service
+
+Payment Service
+
+CRM Service
+
+Analytics Service
+
+Notification Service
+
+Streaming Service
+
+Corporate Service
+
+Admin Service
+
+White Label Service
+
+Gateway API
+
+Definir:
+
+* Responsabilidades
+* Endpoints
+* Eventos
+* Filas
+* Escalabilidade
+
+---
+
+# FASE 6 — APIs
+
+Gerar:
+
+## REST API
+
+Endpoints completos
+
+Métodos
+
+Request
+
+Response
+
+Validações
+
+Autorização
+
+Paginação
+
+Filtros
+
+Versionamento
+
+---
+
+## GraphQL
+
+Queries
+
+Mutations
+
+Subscriptions
+
+Schemas
+
+Resolvers
+
+---
+
+# FASE 7 — INTELIGÊNCIA ARTIFICIAL
+
+Projetar:
+
+Personal Trainer IA
+
+Nutricionista IA
+
+Fisioterapeuta IA
+
+Coach IA
+
+Assistente IA
+
+Definir:
+
+Modelos
+
+Prompts
+
+Treinamento
+
+Contexto
+
+Memória
+
+Recomendações
+
+Aprendizado contínuo
+
+---
+
+# FASE 8 — MOBILE
+
+Definir estrutura Flutter.
+
+Criar:
+
+Pastas
+
+Features
+
+Módulos
+
+Repositories
+
+Services
+
+Providers
+
+State Management
+
+Rotas
+
+Offline First
+
+Cache
+
+Sincronização
+
+Push Notifications
+
+Deep Links
+
+Widgets
+
+---
+
+# FASE 9 — SEGURANÇA
+
+Implementar:
+
+OAuth2
+
+JWT
+
+MFA
+
+Face ID
+
+Touch ID
+
+Biometria
+
+RBAC
+
+LGPD
+
+Criptografia
+
+Logs
+
+Auditoria
+
+Proteção contra fraudes
+
+Proteção contra engenharia reversa
+
+Proteção Root/Jailbreak
+
+---
+
+# FASE 10 — DEVOPS
+
+Criar:
+
+Docker
+
+Docker Compose
+
+Kubernetes
+
+Terraform
+
+CI/CD
+
+GitHub Actions
+
+Deploy Automático
+
+Monitoramento
+
+Backup
+
+Disaster Recovery
+
+Observabilidade
+
+---
+
+# FASE 11 — MONETIZAÇÃO
+
+Criar:
+
+Plano Free
+
+Plano Premium
+
+Plano Professional
+
+Plano Business
+
+Plano Enterprise
+
+Plano Franquias
+
+Plano White Label
+
+Definir:
+
+Recursos
+
+Limites
+
+Preços
+
+Comissões
+
+Marketplace
+
+Streaming
+
+Programas Corporativos
+
+---
+
+# FASE 12 — ROADMAP
+
+Gerar:
+
+MVP
+
+Versão 1.0
+
+Versão 2.0
+
+Versão 3.0
+
+Versão Enterprise
+
+Versão Internacional
+
+Estimativas:
+
+Prazo
+
+Equipe
+
+Custos
+
+Prioridades
+
+Riscos
+
+Dependências
+
+---
+
+ENTREGAR TUDO EM NÍVEL DE PRODUÇÃO REAL.
+
+NÃO RESUMIR.
+
+NÃO OMITIR MÓDULOS.
+
+NÃO GERAR EXEMPLOS GENÉRICOS.
+
+GERAR ESTRUTURA COMPLETA PRONTA PARA DESENVOLVIMENTO.

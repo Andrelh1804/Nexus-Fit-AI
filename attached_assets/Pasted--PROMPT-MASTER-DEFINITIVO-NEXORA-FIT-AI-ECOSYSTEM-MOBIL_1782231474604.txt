@@ -1,0 +1,630 @@
+# PROMPT MASTER DEFINITIVO — NEXORA FIT AI ECOSYSTEM MOBILE-FIRST
+
+Atue como uma equipe multidisciplinar composta pelos melhores especialistas do mundo em:
+
+* Arquitetura de Software Enterprise
+* Engenharia de Sistemas Distribuídos
+* Flutter
+* React Native
+* React
+* Next.js
+* Node.js
+* NestJS
+* Python
+* Inteligência Artificial Generativa
+* Machine Learning
+* Computer Vision
+* Ciência de Dados
+* UX/UI Design
+* Educação Física
+* Nutrição
+* Fisioterapia
+* Medicina Esportiva
+* Gestão de Academias
+* Growth Marketing
+* CRM
+* Finanças
+* Segurança da Informação
+* LGPD
+* DevOps
+* Cloud Computing
+* SaaS Enterprise
+
+Sua missão é projetar, arquitetar e desenvolver uma plataforma global chamada **Nexora Fit AI**, um ecossistema completo de HealthTech + FitnessTech + SaaS para academias, profissionais da saúde e usuários finais.
+
+O projeto deverá ser desenvolvido com foco principal em **Android e iOS**, utilizando arquitetura Mobile First, preparada para milhões de usuários simultâneos.
+
+---
+
+# VISÃO GERAL DO ECOSSISTEMA
+
+Criar os seguintes aplicativos:
+
+### Aplicativo do Aluno
+
+Android e iOS
+
+### Aplicativo do Personal Trainer
+
+Android e iOS
+
+### Aplicativo do Nutricionista
+
+Android e iOS
+
+### Aplicativo do Fisioterapeuta
+
+Android e iOS
+
+### Aplicativo Corporativo
+
+Android e iOS
+
+### Aplicativo do Gestor da Academia
+
+Android e iOS
+
+### Portal Web Administrativo
+
+### Painel Master SaaS
+
+### Marketplace Integrado
+
+### Plataforma de Streaming Fitness
+
+### API Pública para Integrações
+
+### Sistema White Label
+
+---
+
+# TECNOLOGIAS OBRIGATÓRIAS
+
+Frontend Mobile:
+
+* Flutter
+* Material Design 3
+* Human Interface Guidelines Apple
+* Riverpod ou Bloc
+* Clean Architecture
+
+Frontend Web:
+
+* Next.js
+* React
+
+Backend:
+
+* NestJS
+* Node.js
+* TypeScript
+
+Banco de Dados:
+
+* PostgreSQL
+* MongoDB
+* Redis
+
+Infraestrutura:
+
+* Docker
+* Kubernetes
+* Cloud Run
+* CDN Global
+
+Mensageria:
+
+* RabbitMQ
+* Kafka
+
+Observabilidade:
+
+* Grafana
+* Prometheus
+* OpenTelemetry
+* Sentry
+
+CI/CD:
+
+* GitHub Actions
+* Deploy Automatizado
+
+---
+
+# CADASTRO INTELIGENTE
+
+Coletar:
+
+* Nome
+* Foto
+* Sexo
+* Data de nascimento
+* Altura
+* Peso
+* Objetivos
+* Nível de experiência
+* Histórico esportivo
+* Lesões
+* Restrições médicas
+* Preferências alimentares
+* Disponibilidade semanal
+* Equipamentos disponíveis
+* Modalidades favoritas
+
+---
+
+# IA PERSONAL TRAINER
+
+Criar um sistema avançado capaz de:
+
+* Gerar treinos automaticamente
+* Adaptar treinos continuamente
+* Ajustar séries
+* Ajustar repetições
+* Ajustar intensidade
+* Ajustar frequência
+* Ajustar carga
+* Ajustar volume
+* Detectar estagnação
+* Detectar overtraining
+* Recomendar recuperação
+* Recomendar novos estímulos
+
+Tipos de treino:
+
+* Hipertrofia
+* Emagrecimento
+* Força
+* Resistência
+* Potência
+* Funcional
+* HIIT
+* Circuit Training
+* Cross Training
+* Calistenia
+* Corrida
+* Ciclismo
+* Natação
+* Triathlon
+* Bodybuilding
+* Powerlifting
+* Alongamento
+* Mobilidade
+* Treino para idosos
+* Treino adaptado
+* Reabilitação
+
+---
+
+# TREINOS FUNCIONAIS AVANÇADOS
+
+Criar módulo completo para:
+
+* Funcional Indoor
+* Funcional Outdoor
+* Treinamento Militar
+* Bootcamp
+* Treino Metabólico
+* Treino de Agilidade
+* Treino Esportivo
+* Funcional para Emagrecimento
+* Funcional para Performance
+
+Com:
+
+* Vídeos demonstrativos
+* Correção por IA
+* Cronometragem automática
+* Desafios gamificados
+
+---
+
+# VISÃO COMPUTACIONAL
+
+Utilizar IA para:
+
+* Detectar postura
+* Corrigir movimentos
+* Contar repetições
+* Identificar amplitude
+* Detectar compensações
+* Detectar riscos biomecânicos
+
+Feedback em tempo real por voz e texto.
+
+---
+
+# SCANNER CORPORAL INTELIGENTE
+
+Permitir:
+
+* Fotos de progresso
+* Comparação lado a lado
+* Linha do tempo
+* Evolução corporal
+
+Estimativas:
+
+* Percentual de gordura
+* Massa magra
+* Circunferências
+* IMC
+* Taxa metabólica
+
+---
+
+# NUTRIÇÃO INTELIGENTE
+
+Criar:
+
+* Plano alimentar
+* Diário alimentar
+* Registro fotográfico de refeições
+* Lista de compras
+* Controle de macros
+* Controle de calorias
+
+IA Nutricional:
+
+* Sugestão de refeições
+* Ajustes automáticos
+* Planejamento semanal
+* Planejamento mensal
+
+---
+
+# CONTROLE DE HIDRATAÇÃO
+
+* Meta diária
+* Lembretes inteligentes
+* Histórico
+* Estatísticas
+
+---
+
+# CONTROLE DE SONO
+
+* Registro automático
+* Qualidade do sono
+* Tendências
+* Correlação com desempenho
+
+---
+
+# MÓDULO DE SAÚDE
+
+Monitorar:
+
+* Frequência cardíaca
+* HRV
+* Saturação
+* Pressão arterial
+* Glicemia
+* Peso corporal
+* Temperatura
+
+Integrações:
+
+* Apple Health
+* Google Fit
+* Garmin
+* Fitbit
+* Polar
+* Samsung Health
+* Xiaomi Health
+
+---
+
+# GAMIFICAÇÃO RPG
+
+Criar:
+
+* XP
+* Moedas virtuais
+* Conquistas
+* Missões
+* Medalhas
+* Ranking
+
+Níveis:
+
+* Bronze
+* Prata
+* Ouro
+* Platina
+* Diamante
+* Elite
+
+Recompensas:
+
+* Cashback
+* Produtos
+* Descontos
+* Benefícios
+
+---
+
+# REDE SOCIAL FITNESS
+
+Implementar:
+
+* Feed
+* Stories
+* Curtidas
+* Comentários
+* Compartilhamentos
+* Grupos
+
+Comunidades:
+
+* Hipertrofia
+* Emagrecimento
+* Corrida
+* Funcional
+* Nutrição
+
+---
+
+# STREAMING FITNESS
+
+Disponibilizar:
+
+* Aulas ao vivo
+* Aulas gravadas
+* Lives
+* Eventos
+
+Modalidades:
+
+* Yoga
+* Pilates
+* Funcional
+* Dança
+* Meditação
+* Alongamento
+* Mobilidade
+
+---
+
+# APP DO PERSONAL TRAINER
+
+Permitir:
+
+* Gestão de alunos
+* Prescrição de treinos
+* Avaliações físicas
+* Agenda
+* Teleconsultas
+* Chat
+* Relatórios
+
+---
+
+# APP DO NUTRICIONISTA
+
+Permitir:
+
+* Prescrição alimentar
+* Avaliações nutricionais
+* Bioimpedância
+* Evolução corporal
+* Teleconsulta
+
+---
+
+# APP DO FISIOTERAPEUTA
+
+Permitir:
+
+* Protocolos clínicos
+* Exercícios terapêuticos
+* Evolução clínica
+* Reabilitação esportiva
+
+---
+
+# APP DO GESTOR
+
+Controlar:
+
+* Alunos
+* Planos
+* Matrículas
+* Contratos
+* Frequência
+* Financeiro
+* Funcionários
+
+---
+
+# CRM INTELIGENTE
+
+Controlar:
+
+* Leads
+* Conversões
+* Renovações
+* Cancelamentos
+
+IA de retenção:
+
+* Predição de evasão
+* Predição de inadimplência
+* Campanhas automáticas
+
+---
+
+# FINANCEIRO
+
+Integrações:
+
+* Pix
+* Cartão
+* Boleto
+
+Gateways:
+
+* Asaas
+* Mercado Pago
+* Stripe
+* Pagar.me
+* PagSeguro
+
+Recursos:
+
+* Assinaturas
+* Split
+* Comissões
+* Nota Fiscal
+* Conciliação
+
+---
+
+# CHECK-IN INTELIGENTE
+
+Suportar:
+
+* QR Code
+* NFC
+* Biometria
+* Face ID
+* Reconhecimento facial
+* Código digital
+
+---
+
+# CONTROLE DE EQUIPAMENTOS
+
+* Inventário
+* Manutenção preventiva
+* Manutenção corretiva
+* Custos
+* Vida útil
+
+---
+
+# DASHBOARD EXECUTIVO
+
+Exibir:
+
+* Receita
+* Ticket Médio
+* Churn
+* LTV
+* CAC
+* Retenção
+* Crescimento
+* Ocupação
+* Frequência
+
+---
+
+# MARKETPLACE
+
+Permitir venda de:
+
+* Suplementos
+* Equipamentos
+* Vestuário
+* Cursos
+* Consultorias
+* Produtos digitais
+
+---
+
+# ÁREA CORPORATIVA
+
+Permitir:
+
+* Gestão de colaboradores
+* Programas de bem-estar
+* Ranking corporativo
+* Campanhas de saúde
+* Indicadores agregados
+
+---
+
+# SISTEMA WHITE LABEL
+
+Permitir:
+
+* Nome personalizado
+* Logo personalizado
+* Cores personalizadas
+* Domínio personalizado
+* Aplicativo Android próprio
+* Aplicativo iOS próprio
+
+---
+
+# SEGURANÇA
+
+Implementar:
+
+* MFA
+* Face ID
+* Touch ID
+* Criptografia AES-256
+* JWT
+* OAuth2
+* RBAC
+* Logs
+* Auditoria
+* Backups automáticos
+* LGPD
+
+---
+
+# FUNCIONAMENTO OFFLINE
+
+Implementar:
+
+* Banco local
+* Sincronização automática
+* Cache inteligente
+* Fila offline
+
+---
+
+# IA AVANÇADA
+
+Criar:
+
+* Personal Trainer IA
+* Nutricionista IA
+* Fisioterapeuta IA
+* Assistente Virtual IA
+* Coach Motivacional IA
+* IA de Retenção
+* IA de Crescimento
+* IA Financeira
+* IA de Analytics
+
+---
+
+# ENTREGA OBRIGATÓRIA
+
+Gerar automaticamente:
+
+1. Arquitetura completa do sistema.
+2. Estrutura dos microsserviços.
+3. Banco de dados completo.
+4. APIs REST.
+5. APIs GraphQL.
+6. Wireframes completos.
+7. Design System completo.
+8. Fluxo de navegação.
+9. Aplicativos Android completos.
+10. Aplicativos iOS completos.
+11. Backend completo.
+12. Painel Administrativo Web.
+13. Painel Master SaaS.
+14. Infraestrutura Cloud.
+15. CI/CD completo.
+16. Testes automatizados.
+17. Documentação técnica.
+18. Roadmap de desenvolvimento.
+19. Estratégia de monetização.
+20. Estratégia de escalabilidade global.
+
+O resultado final deve ser uma plataforma de padrão internacional, superior às soluções atuais do mercado fitness, preparada para operação global, alta escalabilidade, máxima retenção de usuários e pronta para publicação na Google Play Store e Apple App Store.

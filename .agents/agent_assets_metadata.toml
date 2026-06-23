@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "P4D9OO3YwAHDKPGK-34LA"
+uri = "file://artifacts/nexora-fit/assets/images/icon.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "789v1PdLoFEBwjBYF-xHu"
+uri = "file://artifacts/nexora-fit/assets/images/hero-workout.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Vr7NizPvtrAU1cv00QZ6Y"
+uri = "file://artifacts/nexora-fit/assets/images/hero-nutrition.png"
+type = "image"
+title = "generated_image"

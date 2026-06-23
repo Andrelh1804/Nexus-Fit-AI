@@ -1,0 +1,723 @@
+# PROMPT 04 — DESENVOLVIMENTO COMPLETO DOS APLICATIVOS FLUTTER ANDROID E IOS DO NEXORA FIT AI
+
+Utilize integralmente toda a documentação, arquitetura, banco de dados, APIs, microsserviços, regras de negócio, fluxos de usuários e backend gerados anteriormente para o projeto Nexora Fit AI.
+
+Atue como:
+
+* Arquiteto Mobile Enterprise
+* Especialista Flutter
+* Especialista Dart
+* Especialista UX/UI
+* Especialista Mobile Security
+* Especialista Offline First
+* Especialista Performance Mobile
+* Especialista Firebase
+* Especialista Integrações Mobile
+* Especialista Publicação Google Play e App Store
+
+Sua missão é criar os aplicativos completos Android e iOS em padrão Enterprise Production Ready.
+
+Não resumir.
+
+Não simplificar.
+
+Não gerar apenas exemplos.
+
+Gerar estrutura real pronta para desenvolvimento.
+
+---
+
+# OBJETIVO
+
+Criar todos os aplicativos móveis do ecossistema Nexora Fit AI.
+
+Aplicativos:
+
+1. App Aluno
+2. App Personal Trainer
+3. App Nutricionista
+4. App Fisioterapeuta
+5. App Gestor Academia
+6. App Corporativo
+7. App White Label
+
+Todos utilizando:
+
+* Flutter
+* Dart
+* Clean Architecture
+* Modularização
+* Offline First
+* Escalabilidade Enterprise
+
+---
+
+# ESTRUTURA FLUTTER
+
+Definir estrutura completa:
+
+lib/
+
+core/
+
+shared/
+
+modules/
+
+services/
+
+repositories/
+
+providers/
+
+routes/
+
+widgets/
+
+themes/
+
+localization/
+
+offline/
+
+analytics/
+
+notifications/
+
+security/
+
+Definir organização completa de pastas.
+
+---
+
+# STATE MANAGEMENT
+
+Implementar:
+
+* Riverpod
+  ou
+* Bloc
+
+Definir arquitetura completa.
+
+---
+
+# NAVEGAÇÃO
+
+Implementar:
+
+* GoRouter
+* Deep Links
+* Universal Links
+* Dynamic Links
+
+Criar todas as rotas.
+
+---
+
+# DESIGN SYSTEM
+
+Criar Design System completo.
+
+Definir:
+
+## Cores
+
+Modo Claro
+
+Modo Escuro
+
+Tema Fitness Premium
+
+Tema White Label
+
+---
+
+## Tipografia
+
+Definir:
+
+* H1
+* H2
+* H3
+* H4
+* Body
+* Caption
+
+---
+
+## Componentes
+
+Criar:
+
+* Botões
+* Cards
+* Inputs
+* Dialogs
+* Bottom Sheets
+* Tabs
+* Menus
+* Loading
+* Skeletons
+
+---
+
+# TELAS DO APP ALUNO
+
+Criar wireframe funcional completo.
+
+---
+
+## Splash Screen
+
+* Logo animado
+* Verificação sessão
+* Carregamento inicial
+
+---
+
+## Onboarding
+
+Tela 1
+
+Apresentação
+
+Tela 2
+
+Benefícios
+
+Tela 3
+
+IA Personal Trainer
+
+Tela 4
+
+Nutrição
+
+Tela 5
+
+Evolução
+
+---
+
+## Login
+
+* Email
+* Google
+* Apple
+* Facebook
+* MFA
+
+---
+
+## Cadastro
+
+Campos completos
+
+Validações
+
+Permissões
+
+---
+
+## Dashboard
+
+Exibir:
+
+* Treino do dia
+* Calorias
+* Passos
+* Água
+* Sono
+* Frequência cardíaca
+* Evolução
+
+---
+
+## Treinos
+
+Criar:
+
+Lista
+
+Detalhes
+
+Execução
+
+Cronômetro
+
+Descanso
+
+Histórico
+
+Favoritos
+
+---
+
+## IA Personal Trainer
+
+Chat inteligente
+
+Sugestões
+
+Perguntas
+
+Ajustes automáticos
+
+---
+
+## Nutrição
+
+Plano alimentar
+
+Refeições
+
+Macros
+
+Calorias
+
+Lista de compras
+
+---
+
+## Saúde
+
+Sono
+
+Hidratação
+
+Peso
+
+Indicadores
+
+---
+
+## Evolução
+
+Fotos
+
+Gráficos
+
+Comparativos
+
+Metas
+
+---
+
+## Scanner Corporal
+
+Captura
+
+Processamento
+
+Comparação
+
+---
+
+## Comunidade
+
+Feed
+
+Stories
+
+Grupos
+
+Ranking
+
+Desafios
+
+---
+
+## Marketplace
+
+Produtos
+
+Carrinho
+
+Checkout
+
+Pedidos
+
+---
+
+## Streaming
+
+Aulas
+
+Lives
+
+Eventos
+
+---
+
+## Perfil
+
+Configurações
+
+Segurança
+
+Assinatura
+
+Integrações
+
+---
+
+# APP PERSONAL TRAINER
+
+Criar todas as telas.
+
+Dashboard
+
+Alunos
+
+Agenda
+
+Avaliações
+
+Treinos
+
+Relatórios
+
+Chat
+
+Videoconferência
+
+Financeiro
+
+---
+
+# APP NUTRICIONISTA
+
+Criar todas as telas.
+
+Pacientes
+
+Planos
+
+Avaliações
+
+Consultas
+
+Relatórios
+
+Chat
+
+Agenda
+
+---
+
+# APP FISIOTERAPEUTA
+
+Criar todas as telas.
+
+Pacientes
+
+Protocolos
+
+Exercícios
+
+Avaliações
+
+Evolução
+
+Agenda
+
+---
+
+# APP GESTOR
+
+Criar todas as telas.
+
+Dashboard
+
+CRM
+
+Financeiro
+
+Funcionários
+
+Equipamentos
+
+Check-ins
+
+Marketing
+
+Relatórios
+
+Analytics
+
+---
+
+# APP CORPORATIVO
+
+Criar todas as telas.
+
+Empresas
+
+Funcionários
+
+Campanhas
+
+Desafios
+
+Indicadores
+
+Rankings
+
+---
+
+# PUSH NOTIFICATIONS
+
+Implementar:
+
+Firebase Messaging
+
+OneSignal
+
+Push Inteligente
+
+Campanhas
+
+Lembretes
+
+---
+
+# FUNCIONAMENTO OFFLINE
+
+Implementar:
+
+SQLite
+
+Hive
+
+Isar
+
+Sincronização automática
+
+Fila offline
+
+Cache inteligente
+
+---
+
+# SEGURANÇA MOBILE
+
+Implementar:
+
+Face ID
+
+Touch ID
+
+Biometria
+
+Secure Storage
+
+Token Refresh
+
+Proteção Root
+
+Proteção Jailbreak
+
+Detecção Debug
+
+Criptografia local
+
+---
+
+# INTEGRAÇÕES NATIVAS
+
+Implementar:
+
+Câmera
+
+Microfone
+
+GPS
+
+Bluetooth
+
+NFC
+
+Sensores
+
+QR Code
+
+Galeria
+
+Arquivos
+
+---
+
+# DISPOSITIVOS FITNESS
+
+Integrar:
+
+Apple Health
+
+Google Fit
+
+Garmin
+
+Fitbit
+
+Samsung Health
+
+Polar
+
+Xiaomi
+
+---
+
+# IA MOBILE
+
+Criar:
+
+Chat IA
+
+Coach IA
+
+Nutricionista IA
+
+Assistente IA
+
+Análise de desempenho
+
+Análise comportamental
+
+Recomendações inteligentes
+
+---
+
+# PERFORMANCE
+
+Garantir:
+
+Tempo inicial inferior a 2 segundos
+
+Lazy Loading
+
+Cache
+
+Compressão
+
+Otimização de imagens
+
+Consumo mínimo de bateria
+
+---
+
+# ACESSIBILIDADE
+
+Implementar:
+
+Leitor de tela
+
+Alto contraste
+
+Fontes ajustáveis
+
+Navegação acessível
+
+WCAG 2.2
+
+---
+
+# TESTES
+
+Criar:
+
+Unitários
+
+Widget Tests
+
+Integração
+
+Golden Tests
+
+E2E
+
+---
+
+# ANALYTICS
+
+Implementar:
+
+Firebase Analytics
+
+Mixpanel
+
+Amplitude
+
+Eventos personalizados
+
+Funil completo
+
+---
+
+# PUBLICAÇÃO
+
+Gerar configuração completa para:
+
+Google Play Store
+
+Apple App Store
+
+Criar:
+
+APK
+
+AAB
+
+IPA
+
+Ícones
+
+Splash Screen
+
+Screenshots
+
+Política Privacidade
+
+Termos Uso
+
+---
+
+# WHITE LABEL
+
+Permitir:
+
+Troca de logo
+
+Troca de cores
+
+Troca de nome
+
+Troca de domínio
+
+Troca de branding
+
+Sem alterar código-fonte
+
+---
+
+# ENTREGA OBRIGATÓRIA
+
+Gerar:
+
+1. Estrutura Flutter completa.
+2. Arquitetura Clean Architecture.
+3. Estrutura de módulos.
+4. Todas as telas.
+5. Wireframes completos.
+6. Fluxos de navegação.
+7. Integração com APIs.
+8. Offline First.
+9. Push Notifications.
+10. Segurança Mobile.
+11. Integrações fitness.
+12. Testes automatizados.
+13. Estratégia de publicação.
+14. White Label.
+15. Documentação completa.
+
+Entregar um ecossistema mobile Android e iOS de padrão internacional, superior aos aplicativos MyFitnessPal, Trainerize, Nike Training Club, Technogym e Garmin Connect, preparado para milhões de usuários e integrado ao backend enterprise do Nexora Fit AI.
