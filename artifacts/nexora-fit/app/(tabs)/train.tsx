@@ -7,6 +7,7 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
+import { router } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { LinearGradient } from "expo-linear-gradient";
 import { Feather } from "@expo/vector-icons";
@@ -49,7 +50,6 @@ export default function TrainScreen() {
   const [aiWorkout, setAiWorkout] = useState<WorkoutPlan | null>(null);
 
   const topPad = Platform.OS === "web" ? 67 : insets.top;
-  const bottomPad = Platform.OS === "web" ? 34 : insets.bottom;
 
   const filtered = activeCategory === "All"
     ? WORKOUT_PLANS
@@ -63,7 +63,7 @@ export default function TrainScreen() {
     setAiWorkout(null);
     await new Promise((r) => setTimeout(r, 1800));
     const generated: WorkoutPlan = {
-      id: Date.now().toString(),
+      id: "ai",
       name: "AI: Power Surge",
       type: "Strength",
       duration: 42,
@@ -77,11 +77,21 @@ export default function TrainScreen() {
     Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
   }
 
+  function handleOpenWorkout(workout: WorkoutPlan) {
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
+    router.push(`/workout-session?id=${workout.id}`);
+  }
+
+  function handleAICoach() {
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    router.push("/ai-coach");
+  }
+
   return (
     <View style={[styles.root, { backgroundColor: colors.background }]}>
       <ScrollView
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={[styles.scroll, { paddingTop: topPad + 16, paddingBottom: bottomPad + 100 }]}
+        contentContainerStyle={[styles.scroll, { paddingTop: topPad + 16, paddingBottom: 100 }]}
       >
         {/* AI Generator */}
         <TouchableOpacity onPress={handleGenerateWorkout} activeOpacity={0.85} disabled={aiGenerating}>
@@ -101,15 +111,21 @@ export default function TrainScreen() {
               </View>
             </View>
             <Text style={styles.aiTip}>{randomTip}</Text>
-            <View style={styles.aiButton}>
-              {aiGenerating ? (
-                <Text style={styles.aiButtonText}>Generating...</Text>
-              ) : (
-                <>
-                  <Feather name="zap" size={15} color="#7C3AED" />
-                  <Text style={styles.aiButtonText}>Generate My Workout</Text>
-                </>
-              )}
+            <View style={styles.aiRow}>
+              <View style={styles.aiButton}>
+                {aiGenerating ? (
+                  <Text style={styles.aiButtonText}>Generating...</Text>
+                ) : (
+                  <>
+                    <Feather name="zap" size={15} color="#7C3AED" />
+                    <Text style={styles.aiButtonText}>Generate My Workout</Text>
+                  </>
+                )}
+              </View>
+              <TouchableOpacity onPress={handleAICoach} activeOpacity={0.85} style={styles.coachBtn}>
+                <Feather name="message-circle" size={16} color="rgba(255,255,255,0.9)" />
+                <Text style={styles.coachBtnText}>Ask Coach</Text>
+              </TouchableOpacity>
             </View>
           </LinearGradient>
         </TouchableOpacity>
@@ -123,7 +139,18 @@ export default function TrainScreen() {
                 <Text style={[styles.newBadgeText, { color: colors.primary }]}>NEW</Text>
               </View>
             </View>
-            <WorkoutCard workout={aiWorkout} featured onPress={() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light)} />
+            <WorkoutCard workout={aiWorkout} featured onPress={() => handleOpenWorkout(aiWorkout)} />
+            <TouchableOpacity onPress={() => handleOpenWorkout(aiWorkout)} activeOpacity={0.85}>
+              <LinearGradient
+                colors={[colors.violetDark, colors.primary]}
+                start={{ x: 0, y: 0 }}
+                end={{ x: 1, y: 0 }}
+                style={styles.startBtn}
+              >
+                <Feather name="play" size={16} color="#fff" />
+                <Text style={styles.startBtnText}>Start This Workout</Text>
+              </LinearGradient>
+            </TouchableOpacity>
           </View>
         )}
 
@@ -150,11 +177,7 @@ export default function TrainScreen() {
           </ScrollView>
           <View style={styles.workoutList}>
             {filtered.map((w) => (
-              <WorkoutCard
-                key={w.id}
-                workout={w}
-                onPress={() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light)}
-              />
+              <WorkoutCard key={w.id} workout={w} onPress={() => handleOpenWorkout(w)} />
             ))}
           </View>
         </View>
@@ -201,7 +224,9 @@ const styles = StyleSheet.create({
   aiTitle: { color: "#fff", fontFamily: "Inter_700Bold", fontSize: 17 },
   aiSubtitle: { color: "rgba(255,255,255,0.7)", fontFamily: "Inter_400Regular", fontSize: 13 },
   aiTip: { color: "rgba(255,255,255,0.85)", fontFamily: "Inter_400Regular", fontSize: 13, lineHeight: 19 },
+  aiRow: { flexDirection: "row", gap: 10, alignItems: "center" },
   aiButton: {
+    flex: 1,
     backgroundColor: "#fff",
     borderRadius: 12,
     paddingVertical: 11,
@@ -211,12 +236,31 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   aiButtonText: { color: "#7C3AED", fontFamily: "Inter_700Bold", fontSize: 14 },
+  coachBtn: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 5,
+    backgroundColor: "rgba(255,255,255,0.18)",
+    borderRadius: 12,
+    paddingHorizontal: 12,
+    paddingVertical: 11,
+  },
+  coachBtnText: { color: "rgba(255,255,255,0.9)", fontFamily: "Inter_600SemiBold", fontSize: 13 },
   section: { gap: 12 },
   sectionHeader: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
   sectionTitle: { fontFamily: "Inter_700Bold", fontSize: 18, letterSpacing: -0.3 },
   newBadge: { borderRadius: 20, paddingHorizontal: 8, paddingVertical: 3 },
   newBadgeText: { fontFamily: "Inter_700Bold", fontSize: 10, letterSpacing: 0.5 },
   seeAll: { fontFamily: "Inter_500Medium", fontSize: 13 },
+  startBtn: {
+    borderRadius: 14,
+    paddingVertical: 13,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 8,
+  },
+  startBtnText: { color: "#fff", fontFamily: "Inter_700Bold", fontSize: 15 },
   categories: { gap: 8, paddingVertical: 2 },
   categoryPill: { borderRadius: 20, paddingHorizontal: 14, paddingVertical: 7, borderWidth: 1 },
   categoryText: { fontFamily: "Inter_500Medium", fontSize: 13 },
